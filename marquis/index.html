@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دليل استخدام ثيم ماركيز لمتاجر الأزياء الرجالية على سلة: التثبيت، الإعدادات، الأقسام، الأسئلة الشائعة، والدعم الفني.">
+<title>دليل ثيم ماركيز · الدعم الفني</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2326346E'/%3E%3Cpath fill='%23f4efe6' d='M6.5 22 5 11l5.6 4.6L16 8.5l5.4 7.1L27 11l-1.5 11zM7 24.3h18v2H7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* One reading column, a sticky section index on wide screens. Navy is the brand colour, gold only marks details. */
+:root{
+  --bg:#f6f2ea; --surface:#ffffff; --ink:#15171f; --muted:#6a6a73; --line:#e5dfd2; --navy:#26346e; --gold:#a8873f; --soft:#eceaf4;
+  --display:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; --body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; --latin:'Cormorant Garamond',Georgia,serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0c0c10;--surface:#14151c;--ink:#f1ede4;--muted:#a3a2ac;--line:#272833;--navy:#9aa9ee;--gold:#d2b47a;--soft:#1b1d2c;color-scheme:dark}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;direction:rtl;padding-inline:16px;padding-block:0 64px}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+header{max-width:1080px;margin:0 auto;padding-block:48px 32px;border-bottom:1px solid var(--line);margin-bottom:40px;display:grid;gap:12px}
+.mark{display:flex;align-items:center;gap:12px}
+.mark svg{width:38px;height:38px}
+.mark span{font-family:var(--latin);font-size:22px;font-weight:600;letter-spacing:.42em;direction:ltr;color:var(--gold)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1.25;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;display:grid;gap:4px;font-size:14px}
+.toc a{color:var(--muted);text-decoration:none;padding:6px 12px;border-inline-start:2px solid var(--line)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-color:var(--navy);outline:none}
+main{display:grid;gap:56px;min-width:0}
+section{display:grid;gap:16px;min-width:0;scroll-margin-top:24px}
+h2{font-family:var(--display);font-weight:700;font-size:26px;margin:0;display:flex;align-items:baseline;gap:10px}
+h2 small{font-size:13px;font-weight:500;color:var(--gold);letter-spacing:.04em}
+p{margin:0;max-width:66ch}
+a{color:var(--navy)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:600;font-variant-numeric:tabular-nums}
+ol.steps b{display:block}
+.path{display:inline-block;background:var(--soft);padding:1px 8px;border-radius:6px;font-size:14px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr:last-child td{border-bottom:0}
+td:last-child{white-space:nowrap}
+.search{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+.search input:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
+.count{color:var(--muted);font-size:14px}
+ul.secs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+li.sec{display:grid;gap:4px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+li.sec b{font-weight:600}
+li.sec span{color:var(--muted);font-size:14px;line-height:1.7}
+details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 18px}
+details+details{margin-top:-4px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);display:grid;gap:4px;min-width:0}
+.contact small{color:var(--muted)}
+.contact b{overflow-wrap:anywhere}
+.contact .ltr{direction:ltr;text-align:right}
+.contact a{font-size:14px;width:fit-content}
+footer{max-width:1080px;margin:56px auto 0;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (max-width:860px){.toc{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<header>
+  <div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#26346e"/><path fill="#f4efe6" d="M6.5 22 5 11l5.6 4.6L16 8.5l5.4 7.1L27 11l-1.5 11zM7 24.3h18v2H7z"/></svg><span>MARQUIS</span></div>
+  <h1>دليل استخدام ثيم ماركيز</h1>
+  <p class="lead">كل ما تحتاجه لتجهيز متجرك على سلة بثيم ماركيز للأزياء الرجالية: التثبيت، الإعدادات، الأقسام، الأسئلة الشائعة، وطرق التواصل مع الدعم.</p>
+</header>
+<div class="wrap">
+  <nav class="toc" aria-label="محتويات الدليل">
+    <a href="#start">البداية السريعة</a>
+    <a href="#settings">إعدادات الثيم</a>
+    <a href="#sections">أقسام الصفحة الرئيسية</a>
+    <a href="#images">نصائح الصور</a>
+    <a href="#faq">أسئلة شائعة</a>
+    <a href="#support">الدعم الفني</a>
+  </nav>
+  <main>
+    <section id="start">
+      <h2>البداية السريعة <small>6 خطوات</small></h2>
+      <ol class="steps">
+        <li><div><b>ثبّت الثيم</b>من متجر ثيمات سلة اختر ماركيز واضغط <span class="path">تثبيت</span>.</div></li>
+        <li><div><b>افتح المحرر</b>من لوحة تحكم متجرك افتح صفحة تصميم المتجر واضغط <span class="path">تخصيص</span> على ماركيز. تظهر معاينة حية لمتجرك.</div></li>
+        <li><div><b>اختر ستايل متجرك</b>من <span class="path">إعدادات الثيم ← هوية ماركيز</span> اختر الستايل (ستوديو، أتيليه، ميزون، نوار) واللون الأساسي والخط. هذه الخيارات للتاجر فقط، ولا يغيّرها العميل.</div></li>
+        <li><div><b>أضف الأقسام</b>اضغط <span class="path">⊕ إضافة عنصر جديد</span> واختر الأقسام التي تبدأ بـ «ماركيز —»، ثم رتّبها بالسحب.</div></li>
+        <li><div><b>ضع صورك ونصوصك</b>اترك أي حقل فارغاً ليُخفى. اجعل الصور واضحة والنصوص قصيرة.</div></li>
+        <li><div><b>انشر</b>اضغط حفظ ثم نشر. يظهر التصميم للعملاء مباشرة.</div></li>
+      </ol>
+    </section>
+
+    <section id="settings">
+      <h2>إعدادات الثيم</h2>
+      <p>تجدها في المحرر تحت <span class="path">إعدادات الثيم</span>. إعدادات ماركيز تبدأ من قسم «هوية ماركيز».</p>
+      <div class="tbl"><table>
+        <thead><tr><th>الإعداد</th><th>ماذا يفعل</th><th>الافتراضي</th></tr></thead>
+        <tbody>
+          <tr><td>ستايل المتجر</td><td>يغيّر شكل المتجر كاملاً بين أربعة أنماط: ستوديو (ورقي دافئ)، أتيليه (خياطة حادة)، ميزون (عاجي وذهبي)، نوار (أسود بذهبي).</td><td>ستوديو</td></tr>
+          <tr><td>لون المتجر الأساسي</td><td>لون التمييز في الأزرار والعناوين الصغيرة: نيلي، زيتوني، تيل، كونياك، عنابي، فحمي، أو لون مخصص بكود اللون.</td><td>حسب الستايل</td></tr>
+          <tr><td>خط العناوين</td><td>خط عناوين الأقسام والصفحات: اليكساندريا، آي بي إم بلكس، المسيري، القاهرة، تجوال.</td><td>حسب الستايل</td></tr>
+          <tr><td>شكل الزوايا</td><td>زوايا البطاقات والأزرار: حادة أو ناعمة أو دائرية.</td><td>حسب الستايل</td></tr>
+          <tr><td>اسم المتجر نصاً مع التاج</td><td>يعرض اسم المتجر والتاج بدل صورة الشعار.</td><td>مفعّل</td></tr>
+          <tr><td>شريط عبارات متحرك</td><td>رسائل قصيرة تتحرك أعلى المتجر. اكتب كل رسالة في سطر.</td><td>متوقف</td></tr>
+          <tr><td>دليل المقاسات وحاسبة المقاس</td><td>جدول مقاسات في صفحة المنتج. عدّل الجدول من «جدول المقاسات».</td><td>مفعّل</td></tr>
+          <tr><td>تقدير موعد التوصيل</td><td>يعرض موعداً متوقعاً حسب أقل وأطول مدة وآخر ساعة للطلب.</td><td>مفعّل</td></tr>
+          <tr><td>نقاط الثقة تحت الزر</td><td>ثلاث نقاط قصيرة تحت زر الإضافة للسلة. اكتب كل نقطة في سطر.</td><td>3 نقاط</td></tr>
+          <tr><td>مقارنة المنتجات · شاهدت مؤخراً</td><td>مقارنة منتجين، وشريط بآخر ما شاهده العميل.</td><td>مفعّل</td></tr>
+          <tr><td>كود الخصم في السلة</td><td>يعرض كوداً جاهزاً في السلة مع وصف له.</td><td>فارغ</td></tr>
+          <tr><td>مستويات الولاء</td><td>مستويات (اسم|الحد|المزية) تظهر في حساب العميل.</td><td>4 مستويات</td></tr>
+          <tr><td>رقم واتساب</td><td>يفعّل زر «اطلب عبر واتساب» برسالة جاهزة. اكتبه بالصيغة الدولية مثل 9665XXXXXXXX.</td><td>فارغ</td></tr>
+          <tr><td>تثبيت القائمة · تثبيت زر الإضافة</td><td>تبقى القائمة ظاهرة عند التمرير، وزر الإضافة والكمية أسفل شاشة الجوال في صفحة المنتج.</td><td>حسب الإعداد</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="sections">
+      <h2>أقسام الصفحة الرئيسية <small id="count" class="count"></small></h2>
+      <p>أقسام ماركيز كلها تبدأ بكلمة «ماركيز —». ابحث باسم القسم أو بما تريد عرضه.</p>
+      <div class="search">
+        <input id="q" aria-label="بحث في الأقسام" type="search" placeholder="مثلاً: قصص، مناسبة، باقة، قبل وبعد" autocomplete="off">
+      </div>
+      <ul class="secs" id="secs">
+<li class="sec" data-q="شرائح القصص هيرو بأسلوب القصص شرائح بشريط تقدم، والصورة كاملة على الشاشات العريضة"><b>شرائح القصص</b><span>الهيرو بأسلوب القصص: شرائح بشريط تقدم، تتحرك بنفسها، والصورة تظهر كاملة على الشاشات العريضة.</span></li>
+<li class="sec" data-q="هيرو بينتو شبكة بصور كبيرة وصغيرة بشكل بينتو"><b>هيرو بينتو</b><span>شبكة صور كبيرة وصغيرة تعرّف بالتشكيلة.</span></li>
+<li class="sec" data-q="تسوق حسب المناسبة عمل خروجات يومية مناسبات هدايا بطاقات"><b>تسوّق حسب المناسبة</b><span>بطاقات بصور للمناسبات: العمل، الخروجات، المناسبات، الهدايا.</span></li>
+<li class="sec" data-q="جملة بالصور كلمات مميزة تظهر صورة عند المرور"><b>جملة بالصور</b><span>جملة كبيرة بكلمات مميزة تظهر صورة عند المرور عليها أو لمسها.</span></li>
+<li class="sec" data-q="إطلالة بنقاط المنتجات سبوتلايت قطعة سعر مزايا نقاط تفاعلية"><b>إطلالة بنقاط المنتجات</b><span>صورة بنقاط تفاعلية بجانب القطعة وسعرها ونصها ومزاياها.</span></li>
+<li class="sec" data-q="قبل وبعد مقارنة شريط تفصيل تعديل"><b>قبل وبعد</b><span>صورتان بشريط يتحرك لإظهار الفرق، مع نص وزر.</span></li>
+<li class="sec" data-q="اختبار الستايل أسئلة ترشيح تشكيلة"><b>اختبار الستايل</b><span>ثلاثة أسئلة قصيرة تقترح على العميل تشكيلة مناسبة.</span></li>
+<li class="sec" data-q="صمم باقتك باقة خصم متدرج عدد القطع كود"><b>صمّم باقتك</b><span>يختار العميل قطعاً ويحصل على خصم يزيد بزيادة عدد القطع.</span></li>
+<li class="sec" data-q="شاهدت مؤخرا آخر المنتجات"><b>شاهدت مؤخراً</b><span>شريط بآخر المنتجات التي شاهدها العميل.</span></li>
+<li class="sec" data-q="الفروع معارض مواقع"><b>الفروع</b><span>عرض فروعك ومواقعها.</span></li>
+<li class="sec" data-q="شريط الثقة شحن إرجاع دفع ضمان"><b>شريط الثقة</b><span>نقاط قصيرة: الشحن والإرجاع والدفع والضمان.</span></li>
+<li class="sec" data-q="الفئات تصنيفات بطاقات"><b>الفئات</b><span>بطاقات بصور لأهم تصنيفاتك.</span></li>
+<li class="sec" data-q="منتجات بتبويبات تبويب منتجات"><b>منتجات بتبويبات</b><span>تبويبات لعرض مجموعات منتجات في مكان واحد.</span></li>
+<li class="sec" data-q="شريط عروض متحرك اعلانات"><b>شريط عروض متحرك</b><span>رسائل قصيرة تتحرك عبر الصفحة.</span></li>
+<li class="sec" data-q="بنر صورة كبيرة بانر"><b>بنر صورة كبيرة</b><span>صورة عريضة بعنوان وزر.</span></li>
+<li class="sec" data-q="عرض بعداد عد تنازلي عرض"><b>عرض بعدّاد</b><span>عرض بعدّاد تنازلي يختفي تلقائياً عند انتهائه.</span></li>
+<li class="sec" data-q="أسئلة متكررة اسئلة شائعة"><b>أسئلة متكررة</b><span>أسئلة وأجوبة بصيغة قابلة للطي.</span></li>
+<li class="sec" data-q="تسوق من المقاطع فيديو ريلز"><b>تسوّق من المقاطع</b><span>مقاطع فيديو عمودية قصيرة مرتبطة بمنتجاتك.</span></li>
+<li class="sec" data-q="تسوق المجموعة إطلالة منتجات متعددة"><b>تسوّق المجموعة</b><span>إطلالة كاملة بعدة قطع مع زر إضافة للسلة.</span></li>
+<li class="sec" data-q="القسم التحريري مقال نص وصورة قصة"><b>القسم التحريري</b><span>نص وصورة بأسلوب المجلات.</span></li>
+<li class="sec" data-q="أرقام إحصائيات"><b>أرقام</b><span>أرقام تعرّف بمتجرك: عملاء، طلبات، سنوات.</span></li>
+<li class="sec" data-q="شريط الماركات ماركات شعارات"><b>شريط الماركات</b><span>شعارات الماركات في شريط متحرك.</span></li>
+      </ul>
+      <p>ولثيم ماركيز أيضاً أقسام سلة الأساسية: الصور المتحركة، الروابط السريعة، المنتجات المميزة، المدونة وغيرها.</p>
+    </section>
+
+    <section id="images">
+      <h2>نصائح الصور</h2>
+      <p>استخدم صور JPG أو WebP بحجم أقل من 500 كيلوبايت لسرعة المتجر. الصور الأكبر تعمل لكنها تبطئ التحميل.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>الاستخدام</th><th>الأنسب</th></tr></thead>
+        <tbody>
+          <tr><td>الهيرو وشرائح القصص</td><td>صورة عمودية 4:5 للجوال، أو أفقية 16:9 للحاسب</td></tr>
+          <tr><td>صور القطع والإطلالات</td><td>نسبة 4:5 بخلفية هادئة</td></tr>
+          <tr><td>قبل وبعد</td><td>صورتان بنفس المقاس والزاوية</td></tr>
+          <tr><td>شعارات الماركات</td><td>PNG بخلفية شفافة</td></tr>
+          <tr><td>مقاطع الفيديو</td><td>MP4 عمودي، أقل من 8 ميجابايت</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="faq">
+      <h2>أسئلة شائعة</h2>
+      <div>
+        <details><summary>أضفت قسماً ولم يظهر في المتجر</summary><p>الأقسام التي لا محتوى لها تُخفى تلقائياً. أضف المنتجات أو الصور أو النصوص ثم احفظ.</p></details>
+        <details><summary>هل يغيّر العميل ستايل المتجر؟</summary><p>لا. الستايل واللون والخط يختارها التاجر فقط من إعدادات الثيم، وتظهر كما اخترتها لكل العملاء.</p></details>
+        <details><summary>كيف أفعّل «صمّم باقتك» بخصم متدرج؟</summary><p>أضف القسم واكتب المستويات بصيغة «عدد القطع|نسبة الخصم|كود الخصم» في سطر لكل مستوى، وأنشئ أكواد الخصم نفسها في تسويق سلة بنفس الأسماء.</p></details>
+        <details><summary>كيف أفعّل زر «اطلب عبر واتساب»؟</summary><p>اكتب رقمك بالصيغة الدولية في إعداد «رقم واتساب» ضمن إعدادات الثيم، وعدّل نص الرسالة إن أردت.</p></details>
+        <details><summary>هل يدعم الإنجليزية؟</summary><p>نعم. الثيم عربي أصيل من اليمين لليسار ويدعم الإنجليزية، ويظهر زر اللغة إذا فعّلت تعدد اللغات في متجرك.</p></details>
+        <details><summary>لماذا نافذة تسجيل الدخول بشكل مختلف؟</summary><p>نافذة الدخول صفحة من سلة نفسها ولا يمكن لأي ثيم تغيير محتواها.</p></details>
+        <details><summary>العرض انتهى والقسم اختفى</summary><p>هذا مقصود: أقسام العدّاد تختفي تلقائياً عند انتهاء العرض. غيّر تاريخ الانتهاء لإظهارها من جديد.</p></details>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>الدعم الفني</h2>
+      <p>نرد على استفساراتك ونساعدك في تجهيز متجرك بثيم ماركيز.</p>
+      <div class="contact">
+        <div><small>واتساب</small><b class="ltr">+966 50 621 9892</b><a href="https://wa.me/966506219892" target="_blank" rel="noopener">ابدأ محادثة واتساب</a></div>
+        <div><small>البريد الإلكتروني</small><b class="ltr">mrjaberys@gmail.com</b><a href="mailto:mrjaberys@gmail.com">أرسل رسالة</a></div>
+        <div><small>أوقات الرد</small><b>يومياً من 4 عصراً إلى 10 مساءً</b></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>ماركيز · ثيم سلة · الإصدار 1.0</footer>
+<script>
+(function(){
+  const q=document.getElementById('q'), items=[...document.querySelectorAll('#secs li')], cnt=document.getElementById('count');
+  const apply=()=>{const s=q.value.trim();let n=0;items.forEach(li=>{const ok=!s||li.dataset.q.includes(s)||li.textContent.includes(s);li.hidden=!ok;if(!li.hidden)n++});cnt.textContent=n+' قسماً'};
+  q.addEventListener('input',apply);
+  apply();
+})();
+</script>
+
+</body>
+</html>
