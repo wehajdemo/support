@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دليل استخدام ثيم ماجيستي لمتاجر سلة: التثبيت، الألوان والوضع الداكن، الإعدادات، أقسام الصفحة الرئيسية، صفحة المنتج، والأسئلة الشائعة.">
+<title>دليل ثيم ماجيستي · الإصدار الجديد</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=El+Messiri:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: one reading column, a sticky section index on wide screens, gold used only for marks and links. */
+:root{
+  --bg:#fbfaf8; --surface:#ffffff; --ink:#16130f; --muted:#6f675c; --line:#e7e0d4; --gold:#4f46e5; --gold-soft:#eceafd;
+  --display:'IBM Plex Sans Arabic',system-ui,sans-serif; --body:'IBM Plex Sans Arabic',system-ui,sans-serif; --latin:'Cormorant Garamond',Georgia,serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f0e0c;--surface:#171512;--ink:#f1ebe1;--muted:#a59c8f;--line:#2c2823;--gold:#a5a1f5;--gold-soft:#1d1c3a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0e0c;--surface:#171512;--ink:#f1ebe1;--muted:#a59c8f;--line:#2c2823;--gold:#a5a1f5;--gold-soft:#1d1c3a;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;direction:rtl;padding-inline:16px;padding-block:0 64px}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+header{max-width:1080px;margin:0 auto;padding-block:48px 32px;border-bottom:1px solid var(--line);margin-bottom:40px;display:grid;gap:10px}
+.mark{display:flex;align-items:center;gap:12px;color:var(--gold)}
+.mark svg{width:40px;height:26px}
+.mark span{font-family:var(--latin);font-size:24px;letter-spacing:.3em;direction:ltr}
+h1{font-family:var(--display);font-size:clamp(30px,5vw,44px);line-height:1.25;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;display:grid;gap:4px;font-size:14px}
+.toc a{color:var(--muted);text-decoration:none;padding:6px 12px;border-inline-start:2px solid var(--line)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-color:var(--gold);outline:none}
+main{display:grid;gap:56px;min-width:0}
+section{display:grid;gap:16px;min-width:0;scroll-margin-top:24px}
+h2{font-family:var(--display);font-size:26px;margin:0;display:flex;align-items:baseline;gap:10px}
+h2 small{font-family:var(--body);font-size:13px;color:var(--gold);letter-spacing:.04em}
+p{margin:0;max-width:66ch}
+a{color:var(--gold)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:600;font-variant-numeric:tabular-nums}
+ol.steps b{display:block}
+.path{display:inline-block;background:var(--gold-soft);padding:1px 8px;border-radius:6px;font-size:14px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr:last-child td{border-bottom:0}
+td:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.search{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+.search input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.filters{display:flex;gap:6px}
+.filters button{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+ul.secs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+li.sec{position:relative;display:grid;gap:4px;padding:16px 16px 16px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+li.sec b{font-weight:600;padding-inline-end:64px}
+li.sec span{color:var(--muted);font-size:14px;line-height:1.7}
+li.sec em{position:absolute;top:14px;inset-inline-end:14px;font-style:normal;font-size:11px;letter-spacing:.04em;color:var(--gold);border:1px solid var(--gold);border-radius:99px;padding:1px 8px}
+li.sec em.base{color:var(--muted);border-color:var(--line)}
+.count{color:var(--muted);font-size:14px}
+details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 18px}
+details+details{margin-top:-4px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);display:grid;gap:4px;min-width:0}
+.contact small{color:var(--muted)}
+.contact b{direction:ltr;text-align:right;overflow-wrap:anywhere}
+.contact a{font-size:14px;width:fit-content}
+footer{max-width:1080px;margin:56px auto 0;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<style>td:first-child{min-width:150px}</style><style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<header>
+  <div class="mark"><svg viewBox="0 0 48 30" aria-hidden="true"><path d="M5 24 3 8l11 8 10-13 10 13 11-8-2 16Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 28h36" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="3" cy="7" r="2" fill="currentColor"/><circle cx="24" cy="2.6" r="2.2" fill="currentColor"/><circle cx="45" cy="7" r="2" fill="currentColor"/></svg><span>MAJESTÉ</span></div>
+  <h1>دليل استخدام ثيم ماجيستي</h1>
+  <p class="lead">كل ما تحتاجه لتجهيز متجرك بالإصدار الجديد من ماجيستي: الألوان والوضع الداكن، أقسام الصفحة الرئيسية، صفحة المنتج، والأسئلة الشائعة.</p>
+</header>
+<div class="wrap">
+  <nav class="toc" aria-label="محتويات الدليل">
+    <a href="#start">البداية السريعة</a>
+    <a href="#look">الألوان والمظهر</a>
+    <a href="#settings">إعدادات الثيم</a>
+    <a href="#sections">أقسام الصفحة الرئيسية</a>
+    <a href="#product">صفحة المنتج</a>
+    <a href="#images">الصور</a>
+    <a href="#faq">أسئلة شائعة</a>
+    <a href="#support">الدعم الفني</a>
+  </nav>
+  <main>
+    <section id="start">
+      <h2>البداية السريعة <small>6 خطوات</small></h2>
+      <ol class="steps">
+        <li><div><b>ثبّت الثيم</b>من متجر ثيمات سلة اختر ماجيستي واضغط <span class="path">تثبيت</span>.</div></li>
+        <li><div><b>افتح المحرر</b>من لوحة التحكم افتح صفحة تصميم المتجر واضغط <span class="path">تخصيص</span> على ماجيستي. تظهر معاينة حية لمتجرك.</div></li>
+        <li><div><b>اختر ألوانك</b>من <span class="path">إعدادات الثيم ← ماجيستي</span> غيّر اللون الأساسي ولون الشريط العلوي ليطابقا هويتك. الافتراضي بنفسجي.</div></li>
+        <li><div><b>رتّب الصفحة الرئيسية</b>اضغط <span class="path">⊕ إضافة عنصر جديد</span> واختر الأقسام التي تبدأ بـ «ماجيستي —»، ثم رتّبها بالسحب.</div></li>
+        <li><div><b>أضف صورك ونصوصك</b>اترك أي حقل فارغاً ليُخفى، وأي قسم بلا محتوى يُخفى تلقائياً.</div></li>
+        <li><div><b>انشر</b>اضغط حفظ ثم نشر. يظهر التصميم للعملاء مباشرة.</div></li>
+      </ol>
+    </section>
+
+    <section id="look">
+      <h2>الألوان والمظهر</h2>
+      <p>المظهر كله بيد التاجر: يتحكم فيه من إعدادات الثيم، وليس للزائر.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>الإعداد</th><th>ماذا يفعل</th><th>الافتراضي</th></tr></thead>
+        <tbody>
+          <tr><td>اللون الأساسي</td><td>لون الأزرار والروابط والتمييز في المتجر كله، مع نسخة فاتحة للوضع الداكن.</td><td>#4f46e5</td></tr>
+          <tr><td>لون الشريط العلوي والفوتر</td><td>خلفية الشريط العلوي والتذييل والشريط السفلي، مع ألوان النص والخطوط.</td><td>#0f1020</td></tr>
+          <tr><td>ألوان الوضع الفاتح</td><td>لون النص وخلفية الصفحة وخلفية الأقسام والخطوط الفاصلة.</td><td>أبيض مائل للرمادي</td></tr>
+          <tr><td>خط العناوين</td><td>آي بي إم بلكس (الافتراضي)، المسيري، القاهرة، تجوال، المراعي، ريم كوفي.</td><td>آي بي إم بلكس</td></tr>
+          <tr><td>شكل الحواف</td><td>حادة أو ناعمة لكل البطاقات والأزرار.</td><td>ناعمة</td></tr>
+          <tr><td>أقسام على شكل بطاقات</td><td>يعرض الأقسام كبطاقات عائمة، وأطفئه للحصول على أقسام عريضة.</td><td>مفعّل</td></tr>
+          <tr><td>لمسات الخياطة</td><td>شريط قياس تحت العناوين وغرز خياطة على الأزرار والبطاقات، لمتاجر التفصيل.</td><td>مطفأ</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>الوضع الداكن:</b> يظهر زر القمر/الشمس في الهيدر ويبدّل بين الفاتح والداكن بضغطة، ويحفظ المتجر اختيار كل زائر. الألوان الداكنة تُشتق تلقائياً من لونك الأساسي.</p>
+    </section>
+
+    <section id="settings">
+      <h2>إعدادات الثيم</h2>
+      <p>تجدها في المحرر تحت <span class="path">إعدادات الثيم</span>.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>الإعداد</th><th>ماذا يفعل</th></tr></thead>
+        <tbody>
+          <tr><td>شريط عبارات متحرك</td><td>رسائل قصيرة تتحرك أعلى المتجر. اكتب كل عبارة في سطر.</td></tr>
+          <tr><td>تخطيط رأس الصفحة</td><td>المبسّط (الافتراضي): شعار في المنتصف وقائمة منسدلة، أو الكلاسيكي بشريط علوي وقائمة أفقية. مع خيار تثبيت القائمة أثناء التمرير وقائمة «المزيد».</td></tr>
+          <tr><td>روابط الأقسام تحت الشريط</td><td>يعرض أقسام متجرك كروابط تحت الشريط الرئيسي.</td></tr>
+          <tr><td>شكل بطاقة المنتج</td><td>عمودي أو أفقي، ونسبة صورة البطاقة، وعدد المنتجات في الصف (تلقائي، ٣، ٤، ٥).</td></tr>
+          <tr><td>ألوان المنتج على البطاقة</td><td>تظهر نقاط الألوان المتاحة على بطاقة المنتج.</td></tr>
+          <tr><td>صورة ثانية عند المرور</td><td>تتبدل صورة البطاقة عند مرور المؤشر.</td></tr>
+          <tr><td>العرض السريع</td><td>زر يفتح المنتج في نافذة دون مغادرة الصفحة.</td></tr>
+          <tr><td>شارات «جديد» و«الأكثر مبيعًا»</td><td>اختر المنتجات التي تحمل الشارة، ويمكنك تغيير نص الشارة.</td></tr>
+          <tr><td>تثبيت زر الإضافة للسلة</td><td>يبقى أسفل شاشة الجوال في صفحة المنتج.</td></tr>
+          <tr><td>النصوص</td><td>كل العبارات الثابتة في المتجر قابلة للتعديل من قسم النصوص: الأزرار والشارات وعناوين الأقسام.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="sections">
+      <h2>أقسام الصفحة الرئيسية <small id="count" class="count"></small></h2>
+      <p>23 قسماً خاصاً بماجيستي، إضافة إلى أقسام سلة الأساسية مثل الشرائح والمنتجات المميزة والتوصيات. ابحث بالاسم أو بما تريد عرضه.</p>
+      <div class="search">
+        <input id="q" aria-label="بحث في الأقسام" type="search" placeholder="مثلاً: عدّاد، فيديو، ماركات" autocomplete="off">
+      </div>
+      <ul class="secs" id="secs">
+<li class="sec" data-q="واجهة القصص شرائح بملء الشاشة بعنوان وزر وصورة لكل شريحة، وتتبدل تلقائياً. اضبط عدد الثواني لكل شريحة."><b>واجهة القصص</b><span>شرائح بملء الشاشة بعنوان وزر وصورة لكل شريحة، وتتبدل تلقائياً. اضبط عدد الثواني لكل شريحة.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="شريط الثقة مزايا قصيرة تحت الواجهة: الشحن، الدفع الآمن، الاستبدال، التغليف."><b>شريط الثقة</b><span>مزايا قصيرة تحت الواجهة: الشحن، الدفع الآمن، الاستبدال، التغليف.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="الفئات شبكة أقسام بصور، بتخطيط شبكة أو شريط. ضع صورة ورابطاً لكل قسم."><b>الفئات</b><span>شبكة أقسام بصور، بتخطيط شبكة أو شريط. ضع صورة ورابطاً لكل قسم.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="شبكة البنتو مربعات صور بأحجام مختلفة: الأول كبير والباقي يتنسّق تلقائياً مع أي عدد."><b>شبكة البنتو</b><span>مربعات صور بأحجام مختلفة: الأول كبير والباقي يتنسّق تلقائياً مع أي عدد.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="المرشد أسئلة تكتبها أنت ثم يظهر للعميل المنتج الأنسب مع السبب وزر مشاركة واتساب."><b>المرشد</b><span>أسئلة تكتبها أنت ثم يظهر للعميل المنتج الأنسب مع السبب وزر مشاركة واتساب.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="منتجات بتبويبات عدة تبويبات (مثل: الأكثر مبيعاً، وصل حديثاً، عروض) لكل تبويب منتجاته. التبويب الفارغ يُخفى."><b>منتجات بتبويبات</b><span>عدة تبويبات (مثل: الأكثر مبيعاً، وصل حديثاً، عروض) لكل تبويب منتجاته. التبويب الفارغ يُخفى.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="القسم التحريري صورة كبيرة ونص واقتباس وزر، تحكي قصة مجموعة أو منتج. اختر موضع الصورة يمين أو يسار."><b>القسم التحريري</b><span>صورة كبيرة ونص واقتباس وزر، تحكي قصة مجموعة أو منتج. اختر موضع الصورة يمين أو يسار.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="أرقام أرقام وإنجازات المتجر بخط كبير."><b>أرقام</b><span>أرقام وإنجازات المتجر بخط كبير.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="آراء العملاء آراء تكتبها بنفسك مع الاسم والتقييم."><b>آراء العملاء</b><span>آراء تكتبها بنفسك مع الاسم والتقييم.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="أسئلة متكررة أسئلة وأجوبة قابلة للطي: الشحن، الاستبدال، الدفع."><b>أسئلة متكررة</b><span>أسئلة وأجوبة قابلة للطي: الشحن، الاستبدال، الدفع.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="تخفيض سريع منتجات مخفّضة تلقائياً من متجرك. اختر عدد المنتجات."><b>تخفيض سريع</b><span>منتجات مخفّضة تلقائياً من متجرك. اختر عدد المنتجات.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="عرض بعدّاد عرض بصورة وزر وعدّاد تنازلي، ويختفي القسم تلقائياً عند انتهاء الوقت (صيغة التاريخ YYYY-MM-DD HH:mm)."><b>عرض بعدّاد</b><span>عرض بصورة وزر وعدّاد تنازلي، ويختفي القسم تلقائياً عند انتهاء الوقت (صيغة التاريخ YYYY-MM-DD HH:mm).</span><em>ماجيستي</em></li>
+<li class="sec" data-q="تسوّق من المقاطع مقاطع عمودية بأسلوب ريلز، لكل مقطع منتج مرتبط."><b>تسوّق من المقاطع</b><span>مقاطع عمودية بأسلوب ريلز، لكل مقطع منتج مرتبط.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="تسوّق المجموعة صورة إطلالة واحدة بنقاط على كل قطعة، ويضيف العميل المجموعة كلها للسلة بضغطة."><b>تسوّق المجموعة</b><span>صورة إطلالة واحدة بنقاط على كل قطعة، ويضيف العميل المجموعة كلها للسلة بضغطة.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="لوحات أقسام كبيرة لوحتان أو ثلاث بصور كبيرة توجّه العميل لأهم أقسامك."><b>لوحات أقسام كبيرة</b><span>لوحتان أو ثلاث بصور كبيرة توجّه العميل لأهم أقسامك.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="شريط عروض متحرك عبارات تتحرك باستمرار. تحكّم بسرعة الدوران من حقل المدة."><b>شريط عروض متحرك</b><span>عبارات تتحرك باستمرار. تحكّم بسرعة الدوران من حقل المدة.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="شريط الماركات شعارات الماركات تتحرك، مع خيار صف ثانٍ باتجاه معاكس."><b>شريط الماركات</b><span>شعارات الماركات تتحرك، مع خيار صف ثانٍ باتجاه معاكس.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="بنر صورة كبيرة صورة عريضة مع عنوان ونص وزر، واختر موضع النص."><b>بنر صورة كبيرة</b><span>صورة عريضة مع عنوان ونص وزر، واختر موضع النص.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="عرض برقم كبير رقم بارز مثل «50٪» مع نص وزر، مناسب للتخفيضات الموسمية."><b>عرض برقم كبير</b><span>رقم بارز مثل «50٪» مع نص وزر، مناسب للتخفيضات الموسمية.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="قائمتان بصورة وسط قائمتا منتجات على جانبي صورة مركزية بنص."><b>قائمتان بصورة وسط</b><span>قائمتا منتجات على جانبي صورة مركزية بنص.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="ألواح الإطلالة ألواح بصرية لعرض إطلالات أو مجموعات."><b>ألواح الإطلالة</b><span>ألواح بصرية لعرض إطلالات أو مجموعات.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="صمّم إطلالتك يختار العميل قطعه حسب المناسبة، وتظهر رسالة (مثل كود خصم) عند اكتمال الإطلالة."><b>صمّم إطلالتك</b><span>يختار العميل قطعه حسب المناسبة، وتظهر رسالة (مثل كود خصم) عند اكتمال الإطلالة.</span><em>ماجيستي</em></li>
+<li class="sec" data-q="المجلة مقالات تعرّف بمتجرك ومنتجاتك مع زر «كل المقالات»."><b>المجلة</b><span>مقالات تعرّف بمتجرك ومنتجاتك مع زر «كل المقالات».</span><em>ماجيستي</em></li>
+      </ul>
+    </section>
+
+    <section id="product">
+      <h2>صفحة المنتج</h2>
+      <p>مزايا تفعّلها من إعدادات الثيم، وتعمل تلقائياً بعد الضبط.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>الميزة</th><th>ماذا تفعل</th><th>كيف تضبطها</th></tr></thead>
+        <tbody>
+          <tr><td>حاسبة المقاس</td><td>يدخل العميل قياساته فيقترح له المقاس المناسب.</td><td>فعّلها وأضف جداول المقاسات لكل فئة (بدلات، أحذية…) مع الكلمات المفتاحية.</td></tr>
+          <tr><td>هل يلحق على مناسبتك؟</td><td>يحدد العميل تاريخ مناسبته فيعرف إن كان الطلب سيصله في الوقت.</td><td>اضبط عدد أيام التوصيل واستثناء يوم الجمعة ورسالة التأخير.</td></tr>
+          <tr><td>أكمل الإطلالة</td><td>قطع مكمّلة للمنتج تُضاف للسلة معاً.</td><td>أنشئ الإطلالات واربط بها المنتجات.</td></tr>
+          <tr><td>كود الخصم</td><td>يظهر كود نسخ سريع مع وصفه وعدّاد نهاية الخصم.</td><td>أنشئ الكوبون في سلة ثم اكتب كوده هنا، وفعّل العدّاد إن أردت. اتركه فارغاً لإخفائه.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="images">
+      <h2>الصور</h2>
+      <p>استخدم صور JPG أو WebP بحجم أقل من 500 كيلوبايت لسرعة المتجر. الصور الأكبر تعمل لكنها تبطئ التحميل. للقطات عرض الثيم في سلة: 1600×1200 بكسل وأقل من 200 كيلوبايت.</p>
+      <ul>
+        <li>واجهة القصص: صور عالية الجودة بنسبة قريبة من 16:9 للكمبيوتر، ويقصّ الثيم تلقائياً للجوال.</li>
+        <li>الفئات: صور بنسبة عمودية متقاربة لتبدو الشبكة متناسقة.</li>
+        <li>الماركات: شعارات PNG بخلفية شفافة.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>أسئلة شائعة</h2>
+      <div>
+        <details><summary>أضفت قسماً ولم يظهر في المتجر</summary><p>الأقسام الفارغة تُخفى تلقائياً: التبويب بلا منتجات، والمعرض بلا صور. أضف المحتوى ثم احفظ وانشر.</p></details>
+        <details><summary>كيف أغيّر لون المتجر؟</summary><p>من إعدادات الثيم غيّر «اللون الأساسي». يتغير لون الأزرار والروابط في الوضعين الفاتح والداكن معاً.</p></details>
+        <details><summary>كيف أفعّل الوضع الداكن؟</summary><p>مفعّل تلقائياً: يظهر زر في الهيدر يبدّل بين الفاتح والداكن، ويحفظ المتجر اختيار كل زائر.</p></details>
+        <details><summary>هل الثيم مناسب لغير الأزياء؟</summary><p>نعم. صُمم لمتاجر متعددة الأقسام: أزياء رجالية ونسائية وأطفال، عبايات، إلكترونيات، إكسسوارات وأكثر. غيّر الصور والنصوص والألوان فقط.</p></details>
+        <details><summary>لماذا نافذة تسجيل الدخول بشكل مختلف؟</summary><p>نافذة الدخول صفحة من سلة نفسها ولا يمكن لأي ثيم تغيير محتواها.</p></details>
+        <details><summary>هل يدعم الإنجليزية؟</summary><p>نعم. الثيم عربي أصيل من اليمين لليسار ويدعم الإنجليزية إذا فعّلت تعدد اللغات.</p></details>
+        <details><summary>العرض انتهى والقسم اختفى</summary><p>هذا مقصود: أقسام العدّاد تختفي تلقائياً عند انتهاء الوقت. غيّر تاريخ الانتهاء لإظهارها من جديد.</p></details>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>الدعم الفني</h2>
+      <p>نرد على استفساراتك ونساعدك في تجهيز متجرك بالثيم.</p>
+      <div class="contact">
+        <div><small>واتساب</small><b>+966 53 762 4903</b><a href="https://wa.me/966537624903" target="_blank" rel="noopener">ابدأ محادثة واتساب</a></div>
+        <div><small>الموقع</small><b>wahajdesign.sa</b><a href="https://wahajdesign.sa" target="_blank" rel="noopener">زيارة الموقع</a></div>
+        <div><small>أوقات الرد</small><b style="direction:rtl">يومياً من 4 عصراً إلى 10 مساءً</b></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>ماجيستي · ثيم سلة · الإصدار 2.0</footer>
+<script>
+(function(){
+  const q=document.getElementById('q'), items=[...document.querySelectorAll('#secs li')], cnt=document.getElementById('count');
+  const apply=()=>{const s=q.value.trim();let n=0;items.forEach(li=>{const ok=!s||li.dataset.q.includes(s);li.hidden=!ok;if(ok)n++});cnt.textContent=n+' قسماً'};
+  q.addEventListener('input',apply);apply();
+})();
+</script>
+
+</body>
+</html>
