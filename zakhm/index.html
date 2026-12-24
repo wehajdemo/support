@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دليل استخدام ثيم زَخْم لمتاجر الرياضة واللياقة والصحة على سلة: نوع المتجر، أسماء المنتجات، أقسام الواجهة، خصم طقم الجلسة، بار الشحن المجاني، المظهر والحركة، والدعم الفني.">
+<title>دليل ثيم زَخْم · الدعم الفني</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090b'/%3E%3Cpath d='M9 9h16M12 9l2 6h4l2-6M16 15v5M16 20l-3 5M16 20l3 5' fill='none' stroke='%23f4f5ef' stroke-width='1.6' stroke-linecap='round'/%3E%3Cg fill='%23d7ff3a'%3E%3Ccircle cx='12' cy='9' r='1.8'/%3E%3Ccircle cx='20' cy='9' r='1.8'/%3E%3Ccircle cx='16' cy='20' r='1.8'/%3E%3Ccircle cx='13' cy='25' r='1.6'/%3E%3Ccircle cx='19' cy='25' r='1.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* زَخْم: لوحة مختبر حركة داكنة، لون فولت، وخط زمني مقسّم بعلامات. عمود قراءة وفهرس ثابت على الشاشات العريضة. */
+:root{
+  --bg:#08090b; --surface:#111316; --ink:#f4f5ef; --muted:#a4a8a0; --line:#23262b; --acc:#d7ff3a; --soft:#16191d;
+  --tick:repeating-linear-gradient(90deg,var(--acc) 0 2px,transparent 2px 14px);
+  --display:'Alexandria','IBM Plex Sans Arabic',sans-serif; --body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;padding-inline:16px;padding-block:0 64px}
+header{max-width:1080px;margin:0 auto 40px;padding-block:48px 32px;position:relative;display:grid;gap:12px}
+header::after{content:"";position:absolute;inset-inline:0;bottom:0;height:8px;background:var(--tick);opacity:.7}
+header::before{content:"";position:absolute;inset-inline:0;bottom:3px;height:2px;background:var(--acc);opacity:.85}
+.mark{display:flex;align-items:center;gap:12px}
+.mark svg{width:38px;height:38px}
+.mark span{font-family:var(--mono);font-size:14px;color:var(--muted);direction:ltr;letter-spacing:.2em}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.toc{position:sticky;top:24px;align-self:start;display:grid;gap:4px;font-size:14px}
+.toc a{color:var(--muted);text-decoration:none;padding:6px 12px;border-inline-start:1px solid var(--line)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-inline-start:2px solid var(--acc);outline:none}
+main{display:grid;gap:56px;min-width:0}
+section{display:grid;gap:16px;min-width:0;scroll-margin-top:24px}
+h2{font-family:var(--display);font-weight:700;font-size:26px;margin:0;display:flex;align-items:baseline;gap:10px}
+h2 small{font-family:var(--body);font-size:13px;font-weight:500;color:var(--acc)}
+p{margin:0;max-width:66ch}
+a{color:var(--acc)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--acc);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:500}
+ol.steps b{display:block}
+.path{display:inline-block;background:var(--soft);border:1px solid var(--line);padding:1px 8px;border-radius:6px;font-size:14px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr:last-child td{border-bottom:0}
+code{background:var(--soft);border:1px solid var(--line);padding:0 6px;border-radius:6px;font-size:14px}
+ul.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+ul.tools li{position:relative;display:grid;gap:4px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0;overflow:hidden}
+ul.tools li::before,ul.tools li::after{content:"";position:absolute;width:10px;height:10px;border:0 solid var(--acc);opacity:.8}
+ul.tools li::before{top:6px;inset-inline-start:6px;border-top-width:2px;border-inline-start-width:2px}
+ul.tools li::after{bottom:6px;inset-inline-end:6px;border-bottom-width:2px;border-inline-end-width:2px}
+ul.tools b{font-weight:600}
+ul.tools span{color:var(--muted);font-size:14px;line-height:1.7}
+details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 18px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);display:grid;gap:4px;min-width:0}
+.contact small{color:var(--muted)}
+.contact b{overflow-wrap:anywhere}
+.contact .ltr{direction:ltr;text-align:right}
+.contact a{font-size:14px;width:fit-content}
+footer{max-width:1080px;margin:56px auto 0;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#111316"/><path d="M9 9h16M12 9l2 6h4l2-6M16 15v5M16 20l-3 5M16 20l3 5" fill="none" stroke="#f4f5ef" stroke-width="1.6" stroke-linecap="round"/><g fill="#d7ff3a"><circle cx="12" cy="9" r="1.8"/><circle cx="20" cy="9" r="1.8"/><circle cx="16" cy="20" r="1.8"/><circle cx="13" cy="25" r="1.6"/><circle cx="19" cy="25" r="1.6"/></g></svg><span>ZAKHM</span></div>
+  <h1>دليل استخدام ثيم زَخْم</h1>
+  <p class="lead">زَخْم ثيم لمتاجر الرياضة واللياقة والصحة: رياضي من نقاط الالتقاط يتمرّن في الواجهة ومنتجاتك معلّقة على مفاصله، وخريطة عضلات يتسوّق منها العميل، وجلسة تمرين تجمع العُدّة في طقم واحد. هنا تجد خطوات التشغيل، وما يفعله كل إعداد، وطريقة التواصل معنا.</p>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="محتويات الدليل">
+    <a href="#start">البداية السريعة</a>
+    <a href="#names">أسماء المنتجات</a>
+    <a href="#kinds">أنواع المتاجر</a>
+    <a href="#blocks">أقسام الواجهة</a>
+    <a href="#tools">الأدوات</a>
+    <a href="#settings">المظهر والحركة</a>
+    <a href="#faq">أسئلة شائعة</a>
+    <a href="#support">الدعم الفني</a>
+  </nav>
+
+  <main>
+    <section id="start">
+      <h2>البداية السريعة <small>٦ خطوات</small></h2>
+      <ol class="steps">
+        <li><div><b>اختر نوع متجرك</b>من <span class="path">المتجر الإلكتروني ← الثيمات ← تخصيص ← إعدادات الثيم ← نوع المتجر</span> اختر النوع الأقرب لمتجرك، فتتغيّر حركات الرياضي والأدوات والنصوص الافتراضية.</div></li>
+        <li><div><b>اكتب أسماء المنتجات بوضوح</b>الثيم يقرأ اسم المنتج ليعرف نوعه ومكانه على جسم الرياضي والعضلات التي يخدمها. التفاصيل في القسم التالي.</div></li>
+        <li><div><b>رتّب أقسام الواجهة</b>من <span class="path">عناصر الصفحة</span> أضف أقسام زَخْم وأخفِ ما لا تحتاجه. إذا تركت حقول المنتجات أو الحارات فارغة يستخدم الثيم منتجات متجرك وأقسامه.</div></li>
+        <li><div><b>أنشئ كوبون طقم الجلسة</b>من <span class="path">التسويق ← كوبونات الخصم</span> في سلة، ثم اكتبه في قسم «جلسة اليوم» مع نسبته. إذا تركته فارغاً يُضاف الطقم بدون خصم.</div></li>
+        <li><div><b>اضبط حد الشحن المجاني</b>من <span class="path">إعدادات الثيم ← حد الشحن المجاني</span> اكتب نفس المبلغ الموجود في إعدادات الشحن في سلة، حتى يكتمل بار الأقراص عند المبلغ الصحيح.</div></li>
+        <li><div><b>اختر مظهرك وحركتك</b>الخلفية، واللون الأساسي، وخط العناوين، والزوايا، ثم حركات الواجهة وسرعتها وأثرها، من إعدادات الثيم.</div></li>
+      </ol>
+    </section>
+
+    <section id="names">
+      <h2>أسماء المنتجات</h2>
+      <p>يعرف الثيم نوع المنتج من اسمه، فيعلّقه على المفصل المناسب، ويربطه بالحركات والعضلات والأداة المناسبة:</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>اسم المنتج</th><th>ما يظهر للعميل</th></tr></thead>
+          <tbody>
+            <tr><td>حذاء جري خفيف</td><td>على قدم الرياضي في حركة الجري، ومعه عدّاد عمر الحذاء</td></tr>
+            <tr><td>قفاز ملاكمة 12 أونصة</td><td>على المعصم في حركة اللكمات، ومعه حاسبة وزن القفاز</td></tr>
+            <tr><td>بروتين واي معزول 2 كغ</td><td>على الصدر، ومعه حاسبة البروتين وموعد نفاد العلبة</td></tr>
+            <tr><td>دمبل قابل للتعديل</td><td>في اليد أثناء القرفصاء والضغط، ويظهر مع عضلات الأكتاف والذراعين</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>وللدقة يمكنك إضافة سطر في وصف المنتج: <code>العضلات: الصدر، الأكتاف</code> لخريطة العضلات، و<code>الحصص: 66</code> أو <code>البروتين: 25 غ</code> لحاسبة المكمّلات، و<code>عمر الحذاء: 700 كم</code> لعدّاد الحذاء.</p>
+    </section>
+
+    <section id="kinds">
+      <h2>أنواع المتاجر</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>نوع المتجر</th><th>يناسب</th></tr></thead>
+          <tbody>
+            <tr><td>شامل</td><td>متجر يبيع كل أنواع المنتجات الرياضية</td></tr>
+            <tr><td>مكمّلات وتغذية رياضية</td><td>البروتين والكرياتين والفيتامينات</td></tr>
+            <tr><td>معدات وأجهزة منزلية</td><td>الأوزان والأجهزة والنادي المنزلي</td></tr>
+            <tr><td>جري</td><td>الأحذية والملابس والساعات الرياضية</td></tr>
+            <tr><td>ملابس رياضية</td><td>ملابس التمرين والإحماء</td></tr>
+            <tr><td>يوغا وبيلاتس</td><td>السجادات وأدوات الاستشفاء</td></tr>
+            <tr><td>ملاكمة وفنون قتالية</td><td>القفازات والأكياس والواقيات</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="blocks">
+      <h2>أقسام الواجهة <small>٩ أقسام</small></h2>
+      <ul class="tools">
+        <li><b>الواجهة (مختبر الحركة)</b><span>رياضي يتمرّن ومنتجاتك معلّقة على مفاصله. يلفّ الزائر الكاميرا بالسحب ويشغّل الحركة البطيئة.</span></li>
+        <li><b>شريط الكلمات</b><span>كلمات رياضية تمر في شريط متحرك، أو كلماتك أنت.</span></li>
+        <li><b>المضمار (الأقسام)</b><span>كل قسم حارة في مضمار، تنفتح صورته وتنطلق نقطة على طوله عند المرور.</span></li>
+        <li><b>العُدّة (شبكة المنتجات)</b><span>منتجاتك مع أزرار تصفية حسب النوع، وصورة تتكرر كلقطات حركة عند المرور.</span></li>
+        <li><b>خريطة العضلات</b><span>يختار العميل العضلة من رسمة أمامية وخلفية، فتظهر تمارينها والمنتجات التي تخدمها.</span></li>
+        <li><b>جلسة اليوم</b><span>يرتّب العميل تمارينه على خط زمني، ويرى العضلات التي عملت، ويضيف العُدّة في طقم واحد.</span></li>
+        <li><b>الأدوات</b><span>أدوات نوع متجرك، أو الأدوات التي تختارها أنت.</span></li>
+        <li><b>الوعود (أرقام)</b><span>أرقام متجرك تعدّ من الصفر عند ظهورها.</span></li>
+        <li><b>الثقة والأسئلة</b><span>وعود متجرك وأسئلته الشائعة.</span></li>
+      </ul>
+      <p>وفي السلة: بار حديد يُضاف إليه قرص كلما اقترب المبلغ من حد الشحن المجاني حتى يظهر «NEW PR». وفي صفحة الشكر بعد الدفع: لحظة «رقم قياسي جديد» يرفع فيها الرياضي البار فوق رأسه. يمكنك إيقاف أي منهما من إعدادات الثيم.</p>
+    </section>
+
+    <section id="tools">
+      <h2>الأدوات <small>٦ أدوات</small></h2>
+      <ul class="tools">
+        <li><b>حاسبة المكمّلات</b><span>احتياجك من البروتين يومياً، واليوم الذي تنفد فيه العلبة، مع تذكير قبلها.</span></li>
+        <li><b>مخطط الغرفة</b><span>يسحب العميل المعدات في مخطط من الأعلى، ويتأكد من المسافات الآمنة وارتفاع السقف.</span></li>
+        <li><b>عدّاد الحذاء</b><span>كم استهلك نعل الحذاء بالكيلومترات، ومتى يحين استبداله.</span></li>
+        <li><b>وزن القفاز</b><span>الوزن المناسب بالأونصة حسب وزن العميل ونوع تمرينه.</span></li>
+        <li><b>المقاس</b><span>المقاس المناسب ونسبة تمدّد القماش عند الصدر والخصر والورك.</span></li>
+        <li><b>منظّم التنفّس</b><span>جلسة تنفّس بإيقاع يختاره العميل، لمتاجر اليوغا والاستشفاء.</span></li>
+      </ul>
+      <p>وفي صفحة المنتج يظهر قسم «في الحركة»: الحركات التي يُستخدم فيها المنتج، والمفصل الذي يحمله، والعضلات التي يخدمها، ثم الأداة المناسبة له.</p>
+    </section>
+
+    <section id="settings">
+      <h2>المظهر والحركة</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>الإعداد</th><th>الخيارات</th></tr></thead>
+          <tbody>
+            <tr><td>الخلفية</td><td>ليل (داكنة)، طباشير (فاتحة)، ملعب (أخضر داكن)</td></tr>
+            <tr><td>اللون الأساسي</td><td>فولت، جمري، سماوي، أحمر، بنفسجي، أبيض، أو لونك المخصص</td></tr>
+            <tr><td>خط العناوين</td><td>Alexandria، Readex Pro، Cairo، Tajawal، Noto Kufi Arabic، Lalezar</td></tr>
+            <tr><td>الزوايا</td><td>مستديرة، حادة، ناعمة جداً</td></tr>
+            <tr><td>حركات الواجهة</td><td>قرفصاء، جري، قفز جانبي، رفعة ميتة، ضغط فوق الرأس، وضعية المحارب، لكمات</td></tr>
+            <tr><td>أثر الحركة</td><td>خطوط ضوء ولقطات متتالية، خطوط ضوء فقط، لقطات فقط، أو بدون</td></tr>
+            <tr><td>سرعة الحركة</td><td>هادئة، عادية، سريعة</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>ويمكنك تشغيل أو إيقاف: معايرة البداية، وأرقام المختبر، ودوران الكاميرا، ونبض الصفحة في الهيدر، وخط تخطيط القلب في الفوتر. لون نص الأزرار يُختار تلقائياً (داكن أو أبيض) ليبقى واضحاً فوق أي لون.</p>
+    </section>
+
+    <section id="faq">
+      <h2>أسئلة شائعة</h2>
+      <div>
+        <details><summary>هل يجب أن أصمّم صوراً خاصة للرياضي؟</summary><p>لا. الرياضي يُرسم بالكود، ويستخدم صور منتجاتك كما هي.</p></details>
+        <details><summary>ماذا لو لم يتعرّف الثيم على نوع المنتج؟</summary><p>يظهر المنتج بشكل عادي في الشبكة والسلة، ويُعلّق في الواجهة على المعصم، ولا تظهر له عضلات في صفحته. أضف سطر «العضلات: ...» في وصفه ليظهر في خريطة العضلات.</p></details>
+        <details><summary>لماذا لا يكتمل بار الأقراص عند حد الشحن؟</summary><p>تأكد أن «حد الشحن المجاني» في إعدادات الثيم يطابق المبلغ في إعدادات الشحن في سلة.</p></details>
+        <details><summary>هل تحفظ الأدوات بيانات العميل؟</summary><p>تُحفظ قيم الأدوات (مثل الوزن والمقاس) على جهاز العميل فقط، ولا تُرسل إلى أي جهة.</p></details>
+        <details><summary>الأرقام عربية أم لاتينية؟</summary><p>تتبع إعداد الأرقام في متجرك على سلة، مثل الأسعار تماماً.</p></details>
+        <details><summary>هل يدعم اللغة الإنجليزية؟</summary><p>نعم، كل نصوص الثيم بالعربية والإنجليزية، ويتعدّل الاتجاه تلقائياً.</p></details>
+        <details><summary>هل الحركات تثقل المتجر؟</summary><p>الرياضي يُرسم فقط وهو ظاهر على الشاشة، وتتوقف الحركات تلقائياً لمن فعّل «تقليل الحركة» في جهازه.</p></details>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>الدعم الفني</h2>
+      <p>نرد على استفساراتك ونساعدك في تجهيز متجرك بثيم زَخْم.</p>
+      <div class="contact">
+        <div><small>واتساب</small><b class="ltr">+966 50 621 9892</b><a href="https://wa.me/966506219892" target="_blank" rel="noopener">ابدأ محادثة واتساب</a></div>
+        <div><small>البريد الإلكتروني</small><b class="ltr">mrjaberys@gmail.com</b><a href="mailto:mrjaberys@gmail.com">أرسل رسالة</a></div>
+        <div><small>أوقات الرد</small><b>يومياً من 4 عصراً إلى 10 مساءً</b></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>زَخْم · ثيم سلة · الإصدار 1.0</footer>
+
+</body>
+</html>
