@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دليل استخدام ثيم جوكر لمتاجر الألعاب والبطاقات الرقمية على سلة: نوع المتجر، أسماء المنتجات، منطقة الحساب، أقسام الواجهة، بطاقة اليوم، فتح الرزمة، والدعم الفني.">
+<title>دليل ثيم جوكر · الدعم الفني</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307070a'/%3E%3Crect x='6' y='9' width='20' height='14' rx='3' fill='none' stroke='%23ff5b3a' stroke-width='1.6'/%3E%3Cpath d='M16 12l3 4-3 4-3-4z' fill='%23ff5b3a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* جوكر: طاولة داكنة، لون جمري، وحافة لامعة طيفية. عمود قراءة وفهرس ثابت على الشاشات العريضة. */
+:root{
+  --bg:#07070a; --surface:#111117; --ink:#eeeef3; --muted:#a3a3b2; --line:#24242e; --acc:#ff5b3a; --soft:#17171f;
+  --foil:linear-gradient(90deg,#ff5b3a,#f5b83d,#b6f03c,#22d3ee,#8b5cff,#ff4fa3);
+  --display:'Alexandria','IBM Plex Sans Arabic',sans-serif; --body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;padding-inline:16px;padding-block:0 64px}
+header{max-width:1080px;margin:0 auto 40px;padding-block:48px 32px;position:relative;display:grid;gap:12px}
+header::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--foil);opacity:.8}
+.mark{display:flex;align-items:center;gap:12px}
+.mark svg{width:38px;height:38px}
+.mark span{font-family:var(--mono);font-size:14px;color:var(--muted);direction:ltr;letter-spacing:.2em}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.toc{position:sticky;top:24px;align-self:start;display:grid;gap:4px;font-size:14px}
+.toc a{color:var(--muted);text-decoration:none;padding:6px 12px;border-inline-start:1px solid var(--line)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-inline-start:2px solid var(--acc);outline:none}
+main{display:grid;gap:56px;min-width:0}
+section{display:grid;gap:16px;min-width:0;scroll-margin-top:24px}
+h2{font-family:var(--display);font-weight:700;font-size:26px;margin:0;display:flex;align-items:baseline;gap:10px}
+h2 small{font-family:var(--body);font-size:13px;font-weight:500;color:var(--acc)}
+p{margin:0;max-width:66ch}
+a{color:var(--acc)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--acc);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:500}
+ol.steps b{display:block}
+.path{display:inline-block;background:var(--soft);border:1px solid var(--line);padding:1px 8px;border-radius:6px;font-size:14px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr:last-child td{border-bottom:0}
+code{background:var(--soft);border:1px solid var(--line);padding:0 6px;border-radius:6px;font-size:14px}
+ul.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+ul.tools li{position:relative;display:grid;gap:4px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0;overflow:hidden}
+ul.tools li::before{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:var(--foil);opacity:.55}
+ul.tools b{font-weight:600}
+ul.tools span{color:var(--muted);font-size:14px;line-height:1.7}
+details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 18px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);display:grid;gap:4px;min-width:0}
+.contact small{color:var(--muted)}
+.contact b{overflow-wrap:anywhere}
+.contact .ltr{direction:ltr;text-align:right}
+.contact a{font-size:14px;width:fit-content}
+footer{max-width:1080px;margin:56px auto 0;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#111117"/><rect x="6" y="9" width="20" height="14" rx="3" fill="none" stroke="#ff5b3a" stroke-width="1.6"/><path d="M16 12l3 4-3 4-3-4z" fill="#ff5b3a"/></svg><span>JOKER</span></div>
+  <h1>دليل استخدام ثيم جوكر</h1>
+  <p class="lead">جوكر ثيم لمتاجر الألعاب والبطاقات الرقمية: كل منتج يظهر بطاقة لامعة تُصمَّم من اسمه، والعميل يعرف قبل الشراء هل البطاقة تعمل على حسابه. هنا تجد خطوات التشغيل، وما يفعله كل إعداد، وطريقة التواصل معنا.</p>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="محتويات الدليل">
+    <a href="#start">البداية السريعة</a>
+    <a href="#names">أسماء المنتجات</a>
+    <a href="#kinds">أنواع المتاجر</a>
+    <a href="#tools">أقسام الواجهة</a>
+    <a href="#settings">الألوان واللمعة</a>
+    <a href="#faq">أسئلة شائعة</a>
+    <a href="#support">الدعم الفني</a>
+  </nav>
+
+  <main>
+    <section id="start">
+      <h2>البداية السريعة <small>٦ خطوات</small></h2>
+      <ol class="steps">
+        <li><div><b>اختر نوع متجرك</b>من <span class="path">المتجر الإلكتروني ← الثيمات ← تخصيص ← إعدادات الثيم ← نوع المتجر</span> اختر النوع الأقرب لمتجرك، فتتغيّر بطاقات الواجهة والنصوص والأقسام وترتيبها.</div></li>
+        <li><div><b>اكتب أسماء المنتجات بوضوح</b>اذكر المنصة والقيمة والمنطقة في اسم كل منتج، فيرسم الثيم بطاقته تلقائياً. التفاصيل في القسم التالي.</div></li>
+        <li><div><b>حدّد المنطقة الافتراضية</b>من <span class="path">إعدادات الثيم ← منطقة الحساب الافتراضية للزائر الجديد</span>، ثم اختر ما يحدث للبطاقات التي لا تعمل على حساب الزائر: تظهر باهتة أو تُخفى.</div></li>
+        <li><div><b>رتّب أقسام الواجهة</b>من <span class="path">عناصر الصفحة</span> أضف أقسام جوكر وأخفِ ما لا تحتاجه. الحاسبة والشحن المباشر يجمعان المنصات من منتجاتك إذا تركت حقولها فارغة.</div></li>
+        <li><div><b>أنشئ أكواد الخصم</b>من <span class="path">التسويق ← كوبونات الخصم</span> في سلة، ثم اكتبها في «بطاقة اليوم» وفي «الواجهة» (كود خصم أول طلب).</div></li>
+        <li><div><b>اختر لونك ولمعتك</b>اللون الأساسي، ولمعة البطاقات، وخط العناوين، من إعدادات الثيم.</div></li>
+      </ol>
+    </section>
+
+    <section id="names">
+      <h2>أسماء المنتجات</h2>
+      <p>الثيم يقرأ اسم المنتج ليعرف المنصة والقيمة والمنطقة، ويرسم منها البطاقة دون الحاجة إلى صورة لكل فئة:</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>اسم المنتج</th><th>ما يظهر للعميل</th></tr></thead>
+          <tbody>
+            <tr><td>بطاقة بلايستيشن 50 دولار أمريكي</td><td>بطاقة بلون بلايستيشن، قيمتها 50$، وعليها علامة أمريكا</td></tr>
+            <tr><td>آيتونز 100 ريال سعودي</td><td>بطاقة آيتونز بقيمة 100 ريال للحسابات السعودية</td></tr>
+            <tr><td>شدات ببجي 660</td><td>بطاقة شحن ببجي بـ 660 شدة</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>إذا لم تذكر المنطقة في الاسم، اكتب في وصف المنتج سطراً مثل <code>المنطقة: أمريكا</code>. وإذا لم يتعرّف الثيم على المنصة تظهر صورة المنتج داخل البطاقة.</p>
+    </section>
+
+    <section id="kinds">
+      <h2>أنواع المتاجر</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>نوع المتجر</th><th>يناسب</th></tr></thead>
+          <tbody>
+            <tr><td>شامل</td><td>متجر يبيع كل أنواع البطاقات</td></tr>
+            <tr><td>أجهزة الألعاب</td><td>بلايستيشن، إكس بوكس، نينتندو</td></tr>
+            <tr><td>شحن ألعاب الجوال</td><td>شدات وجواهر وعملات الألعاب</td></tr>
+            <tr><td>تطبيقات واشتراكات</td><td>متاجر التطبيقات وخدمات البث</td></tr>
+            <tr><td>شرائح وباقات اتصالات</td><td>بطاقات الشحن والباقات</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2>أقسام الواجهة <small>١٠ أقسام</small></h2>
+      <ul class="tools">
+        <li><b>الواجهة (رزمة بطاقات)</b><span>رزمة بطاقات لامعة تتبدل، وتذكرة كشط فيها كود خصم أول طلب.</span></li>
+        <li><b>شريط متوفر الآن</b><span>منتجات متجرك تمر في شريط متحرك.</span></li>
+        <li><b>الأقسام (يد ورق)</b><span>أقسامك معروضة كبطاقات مفرودة في اليد.</span></li>
+        <li><b>شبكة البطاقات</b><span>تبويبات منتجات بالبطاقات اللامعة.</span></li>
+        <li><b>حاسبة الرصيد</b><span>يكتب العميل سعر اللعبة، فتختار له أرخص تركيبة بطاقات ويضيفها للسلة بضغطة.</span></li>
+        <li><b>الشحن المباشر</b><span>يحفظ رقم اللاعب، ويعرض أوفر باقة مقابل كل ريال.</span></li>
+        <li><b>بطاقة اليوم</b><span>كشط يومي لكل زائر، والجوائز أكواد خصم تحددها أنت ونسبة كل جائزة.</span></li>
+        <li><b>الإهداء</b><span>ظرف يُفتح وتخرج منه البطاقة مع رسالة العميل.</span></li>
+        <li><b>كيف يعمل والخزنة</b><span>خطوات الشراء، ومثال للخزنة التي تخفي الرمز حتى الضغط المطوّل.</span></li>
+        <li><b>الثقة والأسئلة</b><span>وعود متجرك وأسئلته الشائعة.</span></li>
+      </ul>
+      <p>وفي صفحة «شكراً» بعد الدفع: رزمة مختومة يشقّها العميل فتنقلب بطاقات طلبه واحدة تلو الأخرى. يمكنك إيقافها من <span class="path">إعدادات الثيم ← لحظة «فتح الرزمة»</span>.</p>
+    </section>
+
+    <section id="settings">
+      <h2>الألوان واللمعة</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>الإعداد</th><th>الخيارات</th></tr></thead>
+          <tbody>
+            <tr><td>اللون الأساسي</td><td>جمري، بنفسجي، سماوي، أخضر ليموني، ذهبي، وردي، أو لونك المخصص</td></tr>
+            <tr><td>لمعة البطاقات</td><td>طيفية (هولوغرام)، ذهبية، فضية، أو بدون لمعة</td></tr>
+            <tr><td>خط العناوين</td><td>Alexandria، Readex Pro، Cairo، Tajawal، Noto Kufi Arabic، Lalezar</td></tr>
+            <tr><td>شكل أسفل الصفحة</td><td>جوكر، أعمدة، أو في المنتصف</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>لون نص الأزرار يُختار تلقائياً (داكن أو أبيض) ليبقى واضحاً فوق أي لون تختاره.</p>
+    </section>
+
+    <section id="faq">
+      <h2>أسئلة شائعة</h2>
+      <div>
+        <details><summary>هل يعرض الثيم الرموز للعميل؟</summary><p>الرموز يرسلها نظام سلة في صفحة الطلب وفي رسالة المتجر. الثيم يعرض شكل البطاقات ولحظة فتح الرزمة فقط.</p></details>
+        <details><summary>لماذا لا تظهر بطاقة اليوم؟</summary><p>تظهر بعد أن تضيف جائزة واحدة على الأقل بكود خصم حقيقي من سلة.</p></details>
+        <details><summary>لماذا لا تظهر حاسبة الرصيد أو الشحن المباشر؟</summary><p>يحتاجان منتجات بطاقات يتعرّف الثيم على منصتها وقيمتها. اكتب أسماء المنتجات كما في قسم «أسماء المنتجات».</p></details>
+        <details><summary>هل يجلب الشحن المباشر اسم اللاعب؟</summary><p>لا. يحفظ الثيم رقم اللاعب على جهاز العميل ليجده جاهزاً في المرة القادمة. جلب اسم اللاعب يحتاج ربطاً مع شركة اللعبة.</p></details>
+        <details><summary>الأرقام عربية أم لاتينية؟</summary><p>تتبع إعداد الأرقام في متجرك على سلة، مثل الأسعار تماماً. أما القيمة المطبوعة على البطاقة نفسها فتبقى لاتينية كالبطاقات الحقيقية.</p></details>
+        <details><summary>هل يدعم اللغة الإنجليزية؟</summary><p>نعم، كل نصوص الثيم بالعربية والإنجليزية، ويتعدّل الاتجاه تلقائياً.</p></details>
+        <details><summary>هل الحركات تثقل المتجر؟</summary><p>الحركات خفيفة، وتتوقف تلقائياً لمن فعّل «تقليل الحركة» في جهازه.</p></details>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>الدعم الفني</h2>
+      <p>نرد على استفساراتك ونساعدك في تجهيز متجرك بثيم جوكر.</p>
+      <div class="contact">
+        <div><small>واتساب</small><b class="ltr">+966 50 621 9892</b><a href="https://wa.me/966506219892" target="_blank" rel="noopener">ابدأ محادثة واتساب</a></div>
+        <div><small>البريد الإلكتروني</small><b class="ltr">mrjaberys@gmail.com</b><a href="mailto:mrjaberys@gmail.com">أرسل رسالة</a></div>
+        <div><small>أوقات الرد</small><b>يومياً من 4 عصراً إلى 10 مساءً</b></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>جوكر · ثيم سلة · الإصدار 1.0</footer>
+
+</body>
+</html>
